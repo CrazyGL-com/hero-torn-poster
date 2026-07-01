@@ -1,0 +1,68 @@
+{
+  "name": "@crazygl/hero-torn-poster",
+  "version": "0.1.1",
+  "description": "Torn Poster Hero — Layered torn posters build a premium campaign collage with depth, shadows, and a subtle peel-away motion. A customizable CrazyGL animated hero section — WebGL, React, drop-in.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./metadata.json": "./metadata.json",
+    "./style.css": "./style.css"
+  },
+  "files": [
+    "dist",
+    "metadata.json",
+    "style.css",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@crazygl/core": "^0.1.1",
+    "three": "^0.184.0"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "license": "Apache-2.0",
+  "author": "ybouane",
+  "homepage": "https://crazygl.com/hero/torn-poster",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/crazygl-com/hero-torn-poster.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "three",
+    "3d",
+    "layers",
+    "screenshot",
+    "depth",
+    "parallax",
+    "design",
+    "editorial",
+    "portfolio",
+    "torn-poster",
+    "crazygl",
+    "hero",
+    "hero-section",
+    "webgl",
+    "react",
+    "animation",
+    "ui",
+    "landing-page",
+    "interactive",
+    "frontend",
+    "component",
+    "canvas"
+  ],
+  "bugs": {
+    "url": "https://github.com/crazygl-com/hero-torn-poster/issues"
+  }
+}
